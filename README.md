@@ -53,4 +53,7 @@ SHOW FULL TABLES;   -- 12 BASE TABLEs + 4 VIEWs
 
 ---
 
-*Submitted by: Viraj — SM VITA (MySQL & MongoDB)*
+*Submitted by: 
+Anushka Kulkarni - 24104A0025, EXTC, Batch B
+Viraj Phad  - 24104A0037, EXTC, Batch B
+— SM VITA (MySQL & MongoDB)*
